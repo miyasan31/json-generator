@@ -1296,9 +1296,7 @@
     fastq "^1.6.0"
 
 "@playwright/test@^1.22.2":
-  version "1.26.0"
-  resolved "https://registry.yarnpkg.com/@playwright/test/-/test-1.26.0.tgz#d0c4a7ffaa7df5b4a63e0d8dea133fdb1d6c5aef"
-  integrity sha512-D24pu1k/gQw3Lhbpc38G5bXlBjGDrH5A52MsrH12wz6ohGDeQ+aZg/JFSEsT/B3G8zlJe/EU4EkJK74hpqsjEg==
+  version "1.66.1"
   dependencies:
     "@types/node" "*"
     playwright-core "1.26.0"
